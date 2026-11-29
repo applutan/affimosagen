@@ -1,0 +1,22 @@
+# bebop_dimer.mos - Z_12 Pure Multiplier Dimer (c = 2)
+# Transformation: x |-> 5x (mod 12)
+# Under pure multiplication in Z_12, all units have order <= 2 ((Z_12)* =~ C_2 x C_2).
+
+RING            12
+MOSAIC          /014579AB/2368/
+MULTIPLIER      5
+SHIFT           0
+OUTPUT          media/bebop_dimer
+
+# Presentation
+MODE            clock
+TPS             1.0
+PAUSE           2.0
+COLOR_MODE      auto
+
+# Stage Timings (Seconds)
+MORPH_DUR       2.4
+SORT_DUR        0.8
+HOLD_DUR        1.2
+INTRO_DUR       1.0
+OUTRO_DUR       1.5

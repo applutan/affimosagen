@@ -1,0 +1,24 @@
+# bebop_singular_a4.mos - Z_12 Zero-Divisor Collapse into Triangle Attractor
+# Transformation: x |-> 4x + 1 (mod 12)
+# gcd(4, 12) = 4 != 1: Kernel [0, 3, 6, 9], zero divisors [3, 6, 9]
+# Collapses into the equilateral triangle attractor {1, 5, 9} (tau = 1, c_attr = 3).
+
+RING            12
+MOSAIC          /014579AB/2368/
+MULTIPLIER      4
+SHIFT           1
+OUTPUT          media/bebop_singular_a4
+ALLOW_SINGULAR  yes
+
+# Presentation
+MODE            clock
+TPS             1.5
+PAUSE           1.5
+COLOR_MODE      auto
+
+# Stage Timings (Seconds)
+MORPH_DUR       2.0
+SORT_DUR        0.8
+HOLD_DUR        1.2
+INTRO_DUR       1.0
+OUTRO_DUR       1.5

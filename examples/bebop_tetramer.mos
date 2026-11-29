@@ -1,0 +1,22 @@
+# bebop_tetramer.mos - Z_12 Full Affine Tetramer (c = 4)
+# Transformation: x |-> 5x + 1 (mod 12)
+# Adding affine shift b = 1 enables long cycle length c = 4 in Z_12.
+
+RING            12
+MOSAIC          /014579AB/2368/
+MULTIPLIER      5
+SHIFT           1
+OUTPUT          media/bebop_tetramer
+
+# Presentation
+MODE            clock
+TPS             1.5
+PAUSE           1.5
+COLOR_MODE      auto
+
+# Stage Timings (Seconds)
+MORPH_DUR       2.0
+SORT_DUR        0.8
+HOLD_DUR        1.2
+INTRO_DUR       1.0
+OUTRO_DUR       1.5

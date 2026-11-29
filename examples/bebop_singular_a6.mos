@@ -1,0 +1,24 @@
+# bebop_singular_a6.mos - Z_12 Zero-Divisor Collapse to Chord & Origin Sink
+# Transformation: x |-> 6x (mod 12)
+# gcd(6, 12) = 6 != 1: Kernel [0, 2, 4, 6, 8, 10], zero divisors [2, 4, 6, 8, 10]
+# Collapses 8v & 4v into {0, 6} chords, then into the origin point {0} (tau = 2, c_attr = 1).
+
+RING            12
+MOSAIC          /014579AB/2368/
+MULTIPLIER      6
+SHIFT           0
+OUTPUT          media/bebop_singular_a6
+ALLOW_SINGULAR  yes
+
+# Presentation
+MODE            clock
+TPS             1.5
+PAUSE           1.5
+COLOR_MODE      auto
+
+# Stage Timings (Seconds)
+MORPH_DUR       2.0
+SORT_DUR        0.8
+HOLD_DUR        1.2
+INTRO_DUR       1.0
+OUTRO_DUR       1.5
