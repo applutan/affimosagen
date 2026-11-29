@@ -81,13 +81,18 @@ When $\gcd(a, n) = g > 1$ or $a = 0$, the operator $x \mapsto ax + b$ is a non-i
 
 ## Installation & Quickstart
 
-See [`INSTALL.md`](INSTALL.md) for full prerequisites.
+`affimosagen` requires **Python 3.9+** and **FFmpeg** for video encoding. See [`INSTALL.md`](INSTALL.md) for detailed platform-specific prerequisites.
 
 ```bash
-# Clone and link to PATH
+# 1. System prerequisites (Ubuntu / Debian / WSL2)
+sudo apt update && sudo apt install -y python3 python3-pip ffmpeg
+
+# 2. Clone repository & install Python packages
 git clone https://github.com/applutan/affimosagen.git
 cd affimosagen
 pip install -r requirements.txt
+
+# 3. Link executable to PATH
 ln -sf $(pwd)/affimosagen.py ~/bin/affimosagen
 ```
 

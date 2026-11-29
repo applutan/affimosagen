@@ -1323,6 +1323,19 @@ Examples:
 
     args = parser.parse_args()
 
+    # Verify that ffmpeg is available on PATH for MP4 compilation
+    if not shutil.which("ffmpeg"):
+        sys.stderr.write(
+            "\nError: 'ffmpeg' binary not found on PATH.\n"
+            "affimosagen requires FFmpeg to encode MP4 video animations.\n"
+            "Please install FFmpeg:\n"
+            "  • Ubuntu/Debian/WSL: sudo apt update && sudo apt install ffmpeg\n"
+            "  • macOS (Homebrew):  brew install ffmpeg\n"
+            "  • Fedora:            sudo dnf install ffmpeg\n"
+            "  • Arch Linux:        sudo pacman -S ffmpeg\n\n"
+        )
+        sys.exit(1)
+
     script_path = args.config_file if args.config_file else args.script
     custom_colors = [c.strip() for c in args.colors.split(",")] if args.colors else None
 

@@ -1,16 +1,30 @@
 # Installing and Setting Up `affimosagen`
 
-`affimosagen` requires **Python 3.9+** and **FFmpeg** for video encoding.
+`affimosagen` requires **Python 3.9+** and the **FFmpeg** multimedia encoder.
 
 ---
 
 ## 1. Prerequisites
 
-### System Binaries (Ubuntu / Debian / WSL2)
-```bash
-sudo apt update
-sudo apt install -y python3 python3-pip python3-venv ffmpeg
-```
+### System Binaries (FFmpeg & Python)
+
+* **Ubuntu / Debian / WSL2**:
+  ```bash
+  sudo apt update
+  sudo apt install -y python3 python3-pip python3-venv ffmpeg
+  ```
+* **macOS (Homebrew)**:
+  ```bash
+  brew install python ffmpeg
+  ```
+* **Fedora / RHEL**:
+  ```bash
+  sudo dnf install -y python3 python3-pip ffmpeg
+  ```
+* **Arch Linux**:
+  ```bash
+  sudo pacman -S python python-pip ffmpeg
+  ```
 
 ### Python Libraries
 Install the core scientific visualization dependencies:
